@@ -1,7 +1,7 @@
 const DB_NAME = 'sudoku-master-local';
 const DB_VERSION = 1;
 const STORE = 'records';
-const DEFAULT_SETTINGS = { palette: 'Mint', themeMode: 'System', musicOn: true, musicStyle: 'Cyberpunk', soundOn: true, playerName: '', vibrationOn: true, showTimer: true, mistakeLimit: -1, dailyGoal: 1 };
+const DEFAULT_SETTINGS = { palette: 'Burgundy', themeMode: 'System', musicOn: true, musicStyle: 'Cyberpunk', soundOn: true, playerName: '', vibrationOn: true, showTimer: true, mistakeLimit: -1, dailyGoal: 1 };
 const DEFAULT_STATS = { started: 0, solved: 0, streak: 0, lastDaily: '', best: [-1, -1, -1], xp: 0, rating: 800, flawless: 0, goalDate: '', goalCount: 0 };
 let dbPromise;
 function openDb() {
