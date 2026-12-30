@@ -1,5 +1,5 @@
 /* Versioned, same-origin app-shell cache. Bump CACHE_VERSION for every release. */
-const CACHE_VERSION = 'sudoku-master-shell-v5';
+const CACHE_VERSION = 'sudoku-master-shell-v6';
 const APP_SHELL = ['/', '/index.html', '/offline.html', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/icon-maskable-512.png'];
 
 self.addEventListener('install', (event) => {

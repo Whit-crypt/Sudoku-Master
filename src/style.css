@@ -2,15 +2,58 @@
 @font-face{font-family:SpaceGrotesk;src:url('/space_grotesk_medium.ttf') format('truetype');font-weight:500;font-display:swap}
 @font-face{font-family:SpaceGrotesk;src:url('/space_grotesk_bold.ttf') format('truetype');font-weight:700;font-display:swap}
 @font-face{font-family:Bowlby;src:url('/bowlby_one.ttf') format('truetype');font-weight:400;font-display:swap}
-:root{--bg:#faf1dc;--pattern:#f3e2c8;--panel:#f2dcc0;--panel2:#eac9ab;--border:#2a0b14;--shadow:#7c1730;--accent:#7c1730;--accent-ink:#fff6e8;--text:#2a0b14;--muted:#74434b;--board:#fffbea;--grid:#ddcbb0;--selected:#d6788a;--peer:#f6e2d6;--same:#ebb6be;--note:#8c5560}
-:root[data-palette="olive"]{--bg:#faf1dc;--pattern:#f1e6c6;--panel:#ebddb4;--panel2:#e2d1a0;--border:#1e240c;--shadow:#6b7d1a;--accent:#6b7d1a;--accent-ink:#fff9e9;--text:#1e240c;--muted:#5e6340;--board:#fffbea;--grid:#d6cba5;--selected:#9db22a;--peer:#efe6c2;--same:#d7de8e;--note:#6d7248}
+:root {
+  font-family: SpaceGrotesk, system-ui, sans-serif;
+  color: #2a0b14;
+  background: #faf1dc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --bg: #faf1dc;
+  --pattern: #f3e2c8;
+  --panel: #f2dcc0;
+  --panel2: #eac9ab;
+  --border: #2a0b14;
+  --shadow: #7c1730;
+  --accent: #7c1730;
+  --accent-ink: #fff6e8;
+  --text: #2a0b14;
+  --muted: #74434b;
+  --board: #fffbea;
+  --grid: #ddcbb0;
+  --selected: #d6788a;
+  --peer: #f6e2d6;
+  --same: #ebb6be;
+  --error: #bd3434;
+  --error-bg: #ffe0d8;
+  --note: #8c5560;
+  --radius: 16px;
+
+  color-scheme: light;
+}:root[data-palette="olive"]{--bg:#faf1dc;--pattern:#f1e6c6;--panel:#ebddb4;--panel2:#e2d1a0;--border:#1e240c;--shadow:#6b7d1a;--accent:#6b7d1a;--accent-ink:#fff9e9;--text:#1e240c;--muted:#5e6340;--board:#fffbea;--grid:#d6cba5;--selected:#9db22a;--peer:#efe6c2;--same:#d7de8e;--note:#6d7248}
 :root[data-palette="orange"]{--bg:#faf1dc;--pattern:#f4e3c0;--panel:#f3ddb0;--panel2:#ebcf98;--border:#3a1b09;--shadow:#e8590c;--accent:#e8590c;--accent-ink:#fff8eb;--text:#3a1b09;--muted:#7a5237;--board:#fffbea;--grid:#dccba4;--selected:#ff9248;--peer:#fbe9c9;--same:#ffcda0;--note:#8a5a33}
 :root[data-palette="burgundy"]{--bg:#faf1dc;--pattern:#f3e2c8;--panel:#f2dcc0;--panel2:#eac9ab;--border:#2a0b14;--shadow:#7c1730;--accent:#7c1730;--accent-ink:#fff6e8;--text:#2a0b14;--muted:#74434b;--board:#fffbea;--grid:#ddcbb0;--selected:#d6788a;--peer:#f6e2d6;--same:#ebb6be;--note:#8c5560}
 :root[data-theme="dark"]{color-scheme:dark;--bg:#1c2927;--pattern:#253734;--panel:#2b403a;--panel2:#36544b;--border:#d7e9df;--shadow:#6fb9aa;--accent:#8acfc0;--accent-ink:#17352f;--text:#f3f0e6;--muted:#bdcec5;--board:#243b35;--grid:#47645a;--selected:#456f61;--peer:#304a42;--same:#3b5f52;--note:#b7e4d7}
 :root[data-theme="dark"][data-palette="olive"]{--bg:#1e240c;--pattern:#283011;--panel:#343f17;--panel2:#445220;--border:#faf1dc;--shadow:#a9b93a;--accent:#a9b93a;--accent-ink:#1e240c;--text:#faf1dc;--muted:#cbcda6;--note:#6d7248}
 :root[data-theme="dark"][data-palette="orange"]{--bg:#2b1507;--pattern:#371c0a;--panel:#4a2610;--panel2:#5e3216;--border:#faf1dc;--shadow:#ff6a1a;--accent:#ff7a2e;--accent-ink:#2b1507;--text:#faf1dc;--muted:#e6c9a8;--note:#8a5a33}
-:root[data-theme="dark"][data-palette="burgundy"]{--bg:#2a0b14;--pattern:#36121e;--panel:#4a1625;--panel2:#5e1e31;--border:#faf1dc;--shadow:#e05a74;--accent:#e56e86;--accent-ink:#2a0b14;--text:#faf1dc;--muted:#e3bfc5;--note:#8c5560}
-*{box-sizing:border-box}html,body,#root{min-height:100%;margin:0}body{min-width:320px;background:var(--bg);color:var(--text)}button,input,select{font:inherit}button{color:inherit}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.boot-screen{min-height:100vh;display:grid;place-items:center;font-weight:700;background:var(--bg);color:var(--text)}
+:root[data-theme="dark"][data-palette="burgundy"] {
+  --bg: #2a0b14;
+  --pattern: #36121e;
+  --panel: #4a1625;
+  --panel2: #5e1e31;
+  --border: #faf1dc;
+  --shadow: #e05a74;
+  --accent: #e56e86;
+  --accent-ink: #2a0b14;
+  --text: #faf1dc;
+  --muted: #e3bfc5;
+  --board: #35111d;
+  --grid: #71404c;
+  --selected: #754052;
+  --peer: #4a2431;
+  --same: #60303e;
+  --note: #e3bfc5;
+}*{box-sizing:border-box}html,body,#root{min-height:100%;margin:0}body{min-width:320px;background:var(--bg);color:var(--text)}button,input,select{font:inherit}button{color:inherit}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.boot-screen{min-height:100vh;display:grid;place-items:center;font-weight:700;background:var(--bg);color:var(--text)}
 .app-shell{position:relative;min-height:100vh;overflow:hidden;background:var(--bg);padding:18px 14px 72px}.ambient-pattern{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.25;background-image:linear-gradient(90deg,transparent 94%,var(--pattern) 95%),linear-gradient(transparent 94%,var(--pattern) 95%);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 90%)}.screen,.intro-screen,.rules-screen,.not-found{position:relative;z-index:1;width:min(100%,540px);margin:0 auto}.menu-screen{display:flex;flex-direction:column;gap:14px}.brand{text-align:center;padding:8px 0 4px}.brand-master{display:inline-block;padding:6px 18px;background:var(--accent);color:var(--accent-ink);border:2px solid var(--border);border-radius:9px;box-shadow:4px 4px var(--border);font:17px Bowlby;transform:rotate(-4deg);margin-bottom:8px}.brand-tiles{display:flex;justify-content:center;gap:3px}.tile{display:grid;place-items:center;width:clamp(42px,12vw,56px);height:clamp(48px,13vw,62px);border:3px solid var(--border);border-radius:10px;box-shadow:4px 4px var(--shadow);font:clamp(24px,7vw,32px) Bowlby;transform:rotate(-2deg)}.tile:nth-child(even){transform:rotate(2deg)}.tile-0{background:var(--accent);color:var(--accent-ink)}.tile-1{background:var(--panel);color:var(--text)}.tile-2{background:var(--board);color:var(--text)}.brand p{margin:14px 0 0;color:var(--muted);font-size:13px}.player-card,.home-stat,.lesson-card{background:var(--panel);border:2.5px solid var(--border);border-radius:16px;box-shadow:5px 5px var(--shadow)}.player-card{display:flex;align-items:center;gap:14px;padding:14px}.avatar{width:58px;height:58px;flex:none;display:grid;place-items:center;background:var(--accent);color:var(--accent-ink);border:2px solid var(--border);border-radius:12px;font-size:27px;font-weight:700}.player-info{flex:1;min-width:0}.player-line{display:flex;justify-content:space-between;gap:10px;font-size:18px}.player-line b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.player-line span,.player-info small{color:var(--muted);font-size:13px}.xp-track{height:13px;margin:7px 0 4px;border:2px solid var(--border);border-radius:20px;background:var(--panel2);overflow:hidden}.xp-track i{display:block;height:100%;background:var(--accent);border-radius:20px}.home-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.home-stat{padding:10px 9px;min-width:0}.home-stat b{display:block;font-size:clamp(16px,4vw,21px);white-space:nowrap}.home-stat small{display:block;color:var(--muted);font-size:11px;margin-top:3px;white-space:nowrap}.menu-actions{display:grid;gap:9px}.menu-two{display:grid;grid-template-columns:1fr 1fr;gap:9px}.brutal-button{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:49px;padding:12px 14px;border:2.5px solid var(--border);border-radius:12px;background:var(--panel);box-shadow:4px 4px var(--shadow);font-weight:700;text-align:left;cursor:pointer;transition:transform .12s,box-shadow .12s}.brutal-button:hover{transform:translate(-1px,-1px);box-shadow:5px 5px var(--shadow)}.brutal-button:active{transform:translate(2px,2px);box-shadow:1px 1px var(--shadow)}.brutal-button.primary{background:var(--accent);color:var(--accent-ink);box-shadow:4px 4px var(--border)}.brutal-button:disabled{opacity:.45;cursor:not-allowed;transform:none}.button-meta{margin-left:auto;color:var(--muted);font-size:11px;font-weight:500;text-align:right}.primary .button-meta{color:var(--accent-ink);opacity:.8}.install-button{justify-content:center;background:var(--panel2)}
 .game-screen{display:flex;flex-direction:column;gap:11px}.game-top,.top-tools,.game-meta,.action-row,.game-bottom,.rules-head,.intro-actions,.lesson-actions{display:flex;align-items:center;gap:8px}.game-top{justify-content:space-between}.top-tools{gap:5px}.small-button{width:auto;min-height:42px;padding:8px 12px}.icon-button{width:42px;height:42px;display:grid;place-items:center;border:2px solid var(--border);border-radius:11px;background:var(--panel);box-shadow:3px 3px var(--shadow);font-size:20px;font-weight:700;cursor:pointer}.game-meta{justify-content:space-between}.chip{flex:1;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:7px 6px;border:1.5px solid var(--border);border-radius:9px;background:var(--panel);font-size:12px;font-weight:700}.chip.alert{background:var(--error-bg);color:var(--error)}.board-wrap{position:relative;padding:6px;background:var(--board);border:3px solid var(--border);border-radius:14px;box-shadow:6px 6px var(--shadow)}.sudoku-board{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));width:100%;aspect-ratio:1;overflow:hidden;background:var(--board)}.cell{min-width:0;min-height:0;display:grid;place-items:center;padding:0;border:0;border-right:1px solid var(--grid);border-bottom:1px solid var(--grid);background:transparent;color:var(--text);font-size:clamp(17px,5vw,28px);font-weight:500;cursor:pointer;touch-action:manipulation}.cell.box-right{border-right:2.5px solid var(--border)}.cell.box-bottom{border-bottom:2.5px solid var(--border)}.cell.given{font-weight:700}.cell.selected{background:var(--selected)!important}.cell.peer{background:var(--peer)}.cell.same{background:var(--same)}.cell.wrong{background:var(--error-bg);color:var(--error)}.cell:disabled{opacity:1}.notes-grid{display:grid;grid-template-columns:repeat(3,1fr);width:100%;height:100%;font-size:clamp(7px,1.9vw,11px);line-height:1;align-items:center;justify-items:center;color:var(--note)}.notes-grid i{font-style:normal;min-height:1em}.notes-grid .note-on{font-weight:700}.pause-cover{position:absolute;inset:0;display:grid;place-content:center;gap:16px;text-align:center;background:color-mix(in srgb,var(--bg) 88%,transparent);border-radius:10px}.pause-cover b{font:30px Bowlby}.action-row{gap:6px}.tool-button{flex:1;min-width:0;min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:2px solid var(--border);border-radius:11px;background:var(--panel);box-shadow:3px 3px var(--shadow);cursor:pointer;font-weight:700}.tool-button b{font-size:24px;line-height:1}.tool-button span{font-size:11px;white-space:nowrap}.tool-button.active{background:var(--accent);color:var(--accent-ink)}.tool-button:disabled{opacity:.4;cursor:not-allowed}.digit-pad{display:grid;grid-template-columns:repeat(9,1fr);gap:4px}.digit-pad button{min-width:0;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;border:2px solid var(--border);border-radius:9px;background:var(--panel);box-shadow:3px 3px var(--shadow);cursor:pointer}.digit-pad b{font-size:clamp(18px,5vw,25px)}.digit-pad small{font-size:10px;color:var(--muted)}.digit-pad button:disabled{opacity:.35;cursor:not-allowed}.game-bottom{justify-content:space-between;margin-top:2px}.game-bottom .brutal-button{width:auto;min-height:39px;padding:8px 12px;font-size:12px}.game-bottom span{color:var(--muted);font-size:12px}
 .modal-scrim{position:fixed;z-index:20;inset:0;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(14,25,22,.62);backdrop-filter:blur(4px)}.modal-card{width:min(100%,440px);max-height:min(88vh,760px);display:flex;flex-direction:column;overflow:hidden;background:var(--bg);border:3px solid var(--border);border-radius:20px;box-shadow:8px 8px var(--shadow)}.modal-wide{width:min(100%,520px)}.modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 17px;border-bottom:2px solid var(--border);background:var(--panel)}.modal-head h2{margin:0;font:22px Bowlby;letter-spacing:.01em}.modal-head .icon-button{flex:none}.modal-content{display:flex;flex-direction:column;gap:10px;overflow:auto;padding:17px}.modal-content p{margin:0;line-height:1.5}.muted,.privacy-note{color:var(--muted);font-size:13px}.field-label{display:block;margin-top:4px;font-size:13px;font-weight:700;color:var(--muted)}.choice-row{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.choice{min-height:42px;border:2px solid var(--border);border-radius:9px;background:var(--panel);font-size:12px;font-weight:700;cursor:pointer}.choice.selected{background:var(--accent);color:var(--accent-ink);box-shadow:3px 3px var(--border)}.settings-panel input[type=text],.settings-panel input:not([type]),.settings-panel select,.settings-panel input[type=checkbox]{accent-color:var(--accent)}.settings-panel input:not([type=checkbox]),.settings-panel select,.account-panel input{width:100%;min-height:44px;padding:9px 11px;border:2px solid var(--border);border-radius:9px;background:var(--board);color:var(--text)}.setting-toggle{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--pattern);font-size:14px;font-weight:500}.setting-toggle input{width:21px;height:21px;flex:none}.settings-separator{height:1px;background:var(--pattern);margin:5px 0}.danger-button{border-color:#8b2828;color:#8b2828}.privacy-note{padding:10px;background:var(--panel);border-radius:9px}.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.stats-grid .home-stat{background:var(--panel)}.best-times{grid-column:1/-1;padding:13px;background:var(--panel);border:2px solid var(--border);border-radius:12px}.best-times b{display:block;margin-bottom:8px}.best-times div{display:flex;justify-content:space-between;padding:5px 0;border-top:1px solid var(--pattern)}.achievement-list{display:grid;gap:8px}.achievement{display:flex;align-items:center;gap:12px;padding:12px;border:2px solid var(--border);border-radius:12px;background:var(--panel);opacity:.62}.achievement.unlocked{opacity:1;background:var(--panel2)}.achievement>span{font-size:25px}.achievement b,.achievement small{display:block}.achievement small{margin-top:3px;color:var(--muted)}.outcome-mark{width:64px;height:64px;display:grid;place-items:center;margin:0 auto;border-radius:18px;background:var(--accent);border:2px solid var(--border);font-size:38px}.modal-content h3{text-align:center;margin:2px 0}.modal-content .outcome-mark+p{text-align:center}
@@ -45,38 +88,698 @@
 .settings-panel select option,.account-panel input{color:var(--text)}
 
 
-/* Theme consistency patch: all brand tiles and every Sudoku/tutorial board use the active palette. */
-.brand-tiles .tile{background:var(--panel);color:var(--text);border-color:var(--border);box-shadow:4px 4px var(--shadow)}
-.brand-tiles .tile:nth-child(3n + 1){background:var(--accent);color:var(--accent-ink)}
-.brand-tiles .tile:nth-child(3n + 2){background:var(--panel2);color:var(--text)}
-.brand-tiles .tile:nth-child(3n){background:var(--board);color:var(--text)}
-:root[data-theme="dark"] .brand-tiles .tile{border-color:var(--border)}
-:root[data-theme="dark"] .sudoku-board,
-:root[data-theme="dark"] .board-wrap,
-:root[data-theme="dark"] .lesson-board,
-:root[data-theme="dark"] .mini-board{background:var(--board)}
-:root[data-theme="dark"] .cell{background:var(--board);color:var(--text)}
-:root[data-theme="dark"] .cell.peer{background:var(--peer)}
-:root[data-theme="dark"] .cell.same{background:var(--same)}
-:root[data-theme="dark"] .cell.selected{background:var(--selected)!important;color:var(--text)}
-:root[data-theme="dark"] .cell.wrong{background:var(--error-bg);color:var(--error)}
-:root[data-theme="dark"] .mini-board span{background:var(--board);color:var(--text);border-color:var(--grid)}
-:root[data-theme="dark"][data-palette="mint"]{--board:#203a34;--grid:#55756a;--selected:#497b6d;--peer:#2c4b42;--same:#365f52;--note:#c1e9dc;--error-bg:#54272a;--error:#ffb5b5}
-:root[data-theme="dark"][data-palette="olive"]{--board:#303817;--grid:#687744;--selected:#657d2d;--peer:#3c4920;--same:#53652b;--note:#e0e8ad;--error-bg:#54272a;--error:#ffb5b5}
-:root[data-theme="dark"][data-palette="orange"]{--board:#40200e;--grid:#80502d;--selected:#98501f;--peer:#512b14;--same:#70401c;--note:#ffd1a4;--error-bg:#54272a;--error:#ffb5b5}
-:root[data-theme="dark"][data-palette="burgundy"]{--board:#401522;--grid:#804052;--selected:#8d3048;--peer:#511d2d;--same:#70283e;--note:#f1bdca;--error-bg:#54272a;--error:#ffb5b5}
-.app-footer{position:relative;bottom:auto;left:auto;right:auto;margin:26px auto 2px;padding:8px 0 0;color:var(--muted);font-size:10px;letter-spacing:.16em;font-weight:700;opacity:.72;text-align:center;pointer-events:none}
+/* Responsive viewport and palette corrections */
+:root[data-theme="dark"][data-palette="mint"]{
+  --bg:#172b27;--pattern:#203a34;--panel:#29463e;--panel2:#35584d;
+  --border:#d8eee4;--shadow:#5fae9a;--accent:#78c6ae;--accent-ink:#12352d;
+  --text:#f0f5ed;--muted:#b9d0c5;--board:#203a33;--grid:#45675a;
+  --selected:#477c69;--peer:#2d4d42;--same:#3a6554;--note:#b7e4d7;
+}
+html,body,#root{width:100%;min-height:100%;margin:0}
+html{min-height:100%;background:var(--bg)}
+body{min-height:100vh;min-height:100dvh}
+#root{min-height:100vh;min-height:100dvh}
+.app-shell{width:100%;min-height:100vh;min-height:100dvh;padding-left:clamp(10px,2vw,28px);padding-right:clamp(10px,2vw,28px);padding-top:clamp(10px,2vh,22px);padding-bottom:max(64px,env(safe-area-inset-bottom))}
+.screen,.intro-screen,.rules-screen,.not-found{width:min(100%,760px)}
+.game-screen{width:min(100%,min(92vw,760px));margin-inline:auto}
+.board-wrap{width:100%;max-width:min(100%,76vh);margin-inline:auto}
+.sudoku-board{width:100%;max-height:calc(100dvh - 260px)}
+.modal-scrim{padding:max(10px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}
+.modal-card{max-height:min(92dvh,820px)}
+.entry-shell{min-height:100vh;min-height:100dvh;display:grid;place-items:center}
+.entry-screen{width:min(100%,560px);padding:clamp(14px,3vw,28px)}
+@media (max-width:600px){
+  .app-shell{padding-top:10px;padding-left:10px;padding-right:10px}
+  .screen,.intro-screen,.rules-screen{width:100%}
+  .game-screen{width:100%}
+  .board-wrap{max-width:min(100%,calc(100dvh - 300px))}
+  .cell{font-size:clamp(15px,5.1vw,25px)}
+  .digit-pad button{min-height:clamp(43px,8vh,58px)}
+  .modal-card{max-height:calc(100dvh - 20px);border-radius:16px}
+  .modal-content{padding:13px}
+}
+@media (min-width:900px){
+  .menu-screen{width:min(100%,760px)}
+  .game-screen{width:min(100%,min(76vw,820px))}
+}
+/* =========================================
+   SUDOKU MASTER — COMPLETE THEME CONSISTENCY
+   ========================================= */
 
-/* Global typography update: Times New Roman throughout Sudoku Master */
-html,
-body,
-#root,
-#root *,
-#root *::before,
-#root *::after,
+/* Brand title and all logo tiles */
+.brand-master {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--border);
+  box-shadow: 4px 4px var(--shadow);
+}
+
+.brand-tiles .tile,
+.tile {
+  border-color: var(--border);
+  box-shadow: 4px 4px var(--shadow);
+}
+
+.brand-tiles .tile:nth-child(3n + 1) {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.brand-tiles .tile:nth-child(3n + 2) {
+  background: var(--panel2);
+  color: var(--text);
+}
+
+.brand-tiles .tile:nth-child(3n) {
+  background: var(--board);
+  color: var(--text);
+}
+
+/* All panels and settings */
+.settings-panel,
+.account-panel,
+.modal-card,
+.modal-content,
+.entry-screen,
+.lesson-card {
+  color: var(--text);
+}
+
+.settings-panel input:not([type="checkbox"]),
+.settings-panel select,
+.account-panel input,
+.account-panel select,
+.account-panel textarea {
+  background: var(--board);
+  color: var(--text);
+  border: 2px solid var(--border);
+}
+
+.settings-panel input::placeholder,
+.account-panel input::placeholder,
+.account-panel textarea::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.settings-panel select option,
+.account-panel select option {
+  background: var(--panel);
+  color: var(--text);
+}
+
+/* Account and email interface */
+.account-panel h3,
+.account-email,
+.account-switch,
+.account-switch button,
+.account-panel .text-action {
+  color: var(--text);
+}
+
+.account-avatar {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border: 2px solid var(--border);
+}
+
+.account-switch button,
+.account-panel .text-action {
+  color: var(--accent);
+}
+
+.google-auth {
+  background: var(--panel);
+  color: var(--text);
+  border-color: var(--border) !important;
+}
+
+/* Settings choices and selection buttons */
+.choice {
+  background: var(--panel);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.choice.selected {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--border);
+}
+
+/* Sudoku board and tutorial boards */
+.sudoku-board,
+.board-wrap,
+.lesson-board,
+.mini-board {
+  background: var(--board);
+  border-color: var(--border);
+}
+
+.cell {
+  color: var(--text);
+}
+
+.cell.selected {
+  background: var(--selected) !important;
+  color: var(--text);
+}
+
+.cell.peer {
+  background: var(--peer);
+}
+
+.cell.same {
+  background: var(--same);
+}
+
+/* General text and interactive controls */
 button,
 input,
 select,
 textarea {
-  font-family: "Times New Roman", Times, Georgia, serif !important;
+  accent-color: var(--accent);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline-color: var(--accent);
+}
+
+.field-label,
+.privacy-note,
+.muted {
+  color: var(--muted);
+}
+
+/* Footer watermark */
+.app-footer {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-align: center;
+  opacity: 0.85;
+}
+
+/* ======================================
+   BURGUNDY PALETTE — REMAINING UI FIXES
+   ====================================== */
+
+/* Burgundy logo tiles */
+:root[data-palette="burgundy"] .tile-0 {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+:root[data-palette="burgundy"] .tile-1 {
+  background: var(--panel);
+  color: var(--text);
+}
+
+:root[data-palette="burgundy"] .tile-2 {
+  background: var(--board);
+  color: var(--text);
+}
+
+/* Account interface */
+.account-avatar {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border: 2px solid var(--border);
+}
+
+.account-switch button,
+.text-action {
+  color: var(--accent);
+}
+
+.google-auth {
+  background: var(--panel);
+  color: var(--text);
+  border-color: var(--border) !important;
+}
+
+/* Settings and selection controls */
+.settings-panel,
+.account-panel {
+  color: var(--text);
+}
+
+.settings-panel input:not([type="checkbox"]),
+.settings-panel select,
+.account-panel input,
+.account-panel textarea {
+  background: var(--board);
+  color: var(--text);
+  border: 2px solid var(--border);
+}
+
+.settings-panel select option,
+.account-panel select option {
+  background: var(--panel);
+  color: var(--text);
+}
+
+.choice {
+  background: var(--panel);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.choice.selected {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+/* Rules and tutorial boards */
+.lesson-board,
+.mini-board,
+.sudoku-board,
+.board-wrap {
+  background: var(--board);
+  border-color: var(--border);
+}
+
+.lesson-feedback {
+  background: var(--panel);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+/* Keep interactive controls consistent */
+button,
+input,
+select,
+textarea {
+  accent-color: var(--accent);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline-color: var(--accent);
+}
+
+
+/* =========================================================
+   SUDOKU MASTER — COMPLETE THEME COLOUR CONSISTENCY FIX
+   All four palettes work in Light and Dark modes.
+   ========================================================= */
+
+/* ---------- LIGHT MODE: MINT ---------- */
+:root[data-palette="mint"][data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f2e7;
+  --pattern: #e9e2d4;
+  --panel: #e6f0e9;
+  --panel2: #d6e8df;
+  --border: #203b36;
+  --shadow: #79b8aa;
+  --accent: #6fb9aa;
+  --accent-ink: #17352f;
+  --text: #203b36;
+  --muted: #5d716a;
+  --board: #fffdf6;
+  --grid: #c4d5cc;
+  --selected: #9bd6c9;
+  --peer: #e4eee7;
+  --same: #c6e4d9;
+  --note: #658a7c;
+}
+
+/* ---------- DARK MODE: MINT ---------- */
+:root[data-palette="mint"][data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #172b27;
+  --pattern: #203a34;
+  --panel: #29463e;
+  --panel2: #35584d;
+  --border: #d8eee4;
+  --shadow: #5fae9a;
+  --accent: #78c6ae;
+  --accent-ink: #12352d;
+  --text: #f0f5ed;
+  --muted: #b9d0c5;
+  --board: #203a33;
+  --grid: #45675a;
+  --selected: #477c69;
+  --peer: #2d4d42;
+  --same: #3a6554;
+  --note: #b7e4d7;
+}
+
+/* ---------- LIGHT MODE: OLIVE ---------- */
+:root[data-palette="olive"][data-theme="light"] {
+  color-scheme: light;
+  --bg: #faf1dc;
+  --pattern: #f1e6c6;
+  --panel: #ebddb4;
+  --panel2: #e2d1a0;
+  --border: #1e240c;
+  --shadow: #6b7d1a;
+  --accent: #6b7d1a;
+  --accent-ink: #fff9e9;
+  --text: #1e240c;
+  --muted: #5e6340;
+  --board: #fffbea;
+  --grid: #d6cba5;
+  --selected: #9db22a;
+  --peer: #efe6c2;
+  --same: #d7de8e;
+  --note: #6d7248;
+}
+
+/* ---------- DARK MODE: OLIVE ---------- */
+:root[data-palette="olive"][data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1e240c;
+  --pattern: #283011;
+  --panel: #343f17;
+  --panel2: #445220;
+  --border: #faf1dc;
+  --shadow: #a9b93a;
+  --accent: #a9b93a;
+  --accent-ink: #1e240c;
+  --text: #faf1dc;
+  --muted: #cbcda6;
+  --board: #303817;
+  --grid: #687744;
+  --selected: #657d2d;
+  --peer: #3c4920;
+  --same: #53652b;
+  --note: #e0e8ad;
+}
+
+/* ---------- LIGHT MODE: ORANGE ---------- */
+:root[data-palette="orange"][data-theme="light"] {
+  color-scheme: light;
+  --bg: #faf1dc;
+  --pattern: #f4e3c0;
+  --panel: #f3ddb0;
+  --panel2: #ebcf98;
+  --border: #3a1b09;
+  --shadow: #e8590c;
+  --accent: #e8590c;
+  --accent-ink: #fff8eb;
+  --text: #3a1b09;
+  --muted: #7a5237;
+  --board: #fffbea;
+  --grid: #dccba4;
+  --selected: #ff9248;
+  --peer: #fbe9c9;
+  --same: #ffcda0;
+  --note: #8a5a33;
+}
+
+/* ---------- DARK MODE: ORANGE ---------- */
+:root[data-palette="orange"][data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #2b1507;
+  --pattern: #371c0a;
+  --panel: #4a2610;
+  --panel2: #5e3216;
+  --border: #faf1dc;
+  --shadow: #ff6a1a;
+  --accent: #ff7a2e;
+  --accent-ink: #2b1507;
+  --text: #faf1dc;
+  --muted: #e6c9a8;
+  --board: #40200e;
+  --grid: #80502d;
+  --selected: #98501f;
+  --peer: #512b14;
+  --same: #70401c;
+  --note: #ffd1a4;
+}
+
+/* ---------- LIGHT MODE: BURGUNDY ---------- */
+:root[data-palette="burgundy"][data-theme="light"] {
+  color-scheme: light;
+  --bg: #faf1dc;
+  --pattern: #f3e2c8;
+  --panel: #f2dcc0;
+  --panel2: #eac9ab;
+  --border: #2a0b14;
+  --shadow: #7c1730;
+  --accent: #7c1730;
+  --accent-ink: #fff6e8;
+  --text: #2a0b14;
+  --muted: #74434b;
+  --board: #fffbea;
+  --grid: #ddcbb0;
+  --selected: #d6788a;
+  --peer: #f6e2d6;
+  --same: #ebb6be;
+  --note: #8c5560;
+}
+
+/* ---------- DARK MODE: BURGUNDY ---------- */
+:root[data-palette="burgundy"][data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #2a0b14;
+  --pattern: #36121e;
+  --panel: #4a1625;
+  --panel2: #5e1e31;
+  --border: #faf1dc;
+  --shadow: #e05a74;
+  --accent: #e56e86;
+  --accent-ink: #2a0b14;
+  --text: #faf1dc;
+  --muted: #e3bfc5;
+  --board: #401522;
+  --grid: #804052;
+  --selected: #8d3048;
+  --peer: #511d2d;
+  --same: #70283e;
+  --note: #f1bdca;
+}
+
+/* ---------- BRAND / LOGO ---------- */
+.brand-master,
+.intro-mark,
+.avatar,
+.not-found .brand-tile {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--border);
+}
+
+.brand-tiles .tile,
+.tile {
+  border-color: var(--border);
+  box-shadow: 4px 4px var(--shadow);
+}
+
+.brand-tiles .tile-0 {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.brand-tiles .tile-1 {
+  background: var(--panel);
+  color: var(--text);
+}
+
+.brand-tiles .tile-2 {
+  background: var(--board);
+  color: var(--text);
+}
+
+/* ---------- BUTTONS AND SETTINGS ---------- */
+.brutal-button,
+.icon-button,
+.tool-button,
+.digit-pad button,
+.choice,
+.settings-panel input:not([type="checkbox"]),
+.settings-panel select,
+.account-panel input {
+  border-color: var(--border);
+}
+
+.brutal-button,
+.icon-button,
+.tool-button,
+.digit-pad button,
+.choice {
+  background-color: var(--panel);
+  color: var(--text);
+  box-shadow: 3px 3px var(--shadow);
+}
+
+.brutal-button.primary,
+.tool-button.active,
+.choice.selected {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.install-button,
+.achievement.unlocked {
+  background: var(--panel2);
+  color: var(--text);
+}
+
+.field-label,
+.muted,
+.privacy-note,
+.button-meta,
+.player-info small,
+.player-line span {
+  color: var(--muted);
+}
+
+.settings-panel input:not([type="checkbox"]),
+.settings-panel select,
+.account-panel input {
+  background: var(--board);
+  color: var(--text);
+}
+
+.settings-panel input::placeholder,
+.account-panel input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+.settings-panel input,
+.settings-panel select {
+  accent-color: var(--accent);
+}
+
+/* ---------- SUDOKU BOARD AND TUTORIAL BOARDS ---------- */
+.board-wrap,
+.sudoku-board,
+.lesson-board,
+.mini-board {
+  background: var(--board);
+  border-color: var(--border);
+}
+
+.cell {
+  background: var(--board);
+  color: var(--text);
+  border-color: var(--grid);
+}
+
+.cell.peer {
+  background: var(--peer);
+}
+
+.cell.same {
+  background: var(--same);
+}
+
+.cell.selected {
+  background: var(--selected) !important;
+  color: var(--text);
+}
+
+.cell.wrong {
+  background: var(--error-bg);
+  color: var(--error);
+}
+
+.mini-board span {
+  background: var(--board);
+  color: var(--text);
+  border-color: var(--grid);
+}
+
+.notes-grid {
+  color: var(--note);
+}
+
+/* ---------- INTRO, RULES AND PROGRESS ---------- */
+.intro-screen,
+.rules-screen {
+  color: var(--text);
+}
+
+.intro-screen h1,
+.rules-screen h1,
+.lesson-number {
+  color: var(--accent);
+}
+
+.intro-screen p,
+.rules-screen > p,
+.eyebrow,
+.lesson-card small {
+  color: var(--muted);
+}
+
+.dots span.active,
+.lesson-dots i.active {
+  background: var(--accent);
+}
+
+.xp-track {
+  background: var(--panel2);
+}
+
+.xp-track i {
+  background: var(--accent);
+}
+
+.player-card,
+.home-stat,
+.lesson-card,
+.modal-card,
+.modal-head,
+.modal-content,
+.privacy-note,
+.toast,
+.achievement,
+.best-times {
+  color: var(--text);
+}
+
+.player-card,
+.home-stat,
+.lesson-card,
+.achievement,
+.best-times {
+  background-color: var(--panel);
+}
+
+/* ---------- ACCOUNT PANEL ---------- */
+.account-avatar {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--border);
+}
+
+.account-switch button,
+.text-action {
+  color: var(--accent);
+}
+
+.account-message {
+  background: var(--panel2);
+  color: var(--text);
+}
+
+/* ---------- GENERAL THEME SAFETY ---------- */
+html,
+body,
+#root,
+.app-shell {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline-color: var(--accent);
+}
+
+.app-footer {
+  color: var(--muted);
 }
